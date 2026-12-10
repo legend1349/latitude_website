@@ -36,36 +36,7 @@
   }
 
   // ── Scroll reveal ────────────────────────────────────────
-  const revealSelector = [
-    '.about__body',
-    '.about__aside',
-    '.mission__quote',
-    '.mission__body',
-    '.courses__intro',
-    '.courses__grid',
-    '.offer__heading',
-    '.offer__panel--primary',
-    '.offer__panel--secondary',
-    '.week__intro',
-    '.week__tracks',
-    '.week__flow',
-    '.vs__heading',
-    '.vs__body',
-    '.location__body',
-    '.location__aside',
-    '.serve__icon',
-    '.serve__heading',
-    '.serve__details',
-    '.samples__card',
-    '.timings__head',
-    '.timings__table-wrap',
-    '.pricing__inner',
-    '.enrol__steps',
-    '.feedback__inner',
-    '.faq__list',
-    '.contact__header',
-    '.contact__form',
-  ].join(', ');
+  const revealSelector = '.reveal';
 
   const revealEls = document.querySelectorAll(revealSelector);
 

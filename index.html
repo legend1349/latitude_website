@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Latitude | Year 11 &amp; 12 Mathematics Tutoring, Sydney North-West</title>
-  <meta name="description" content="Latitude offers small-group Year 11 and Year 12 Mathematics tutoring in Sydney's north-west, with in-person lessons in Rouse Hill and online homework-help support." />
-  <meta name="theme-color" content="#2E2925" />
+  <title>Latitude Tutoring | Year 11 and 12 Maths tutoring in Rouse Hill</title>
+  <meta name="description" content="Small-group Year 11 and 12 Maths tutoring at Vinegar Hill Memorial Library, Rouse Hill, with a weekly online homework-help session. Standard, Advanced and Extension courses." />
+  <meta name="theme-color" content="#FFFCF7" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
   <script>
@@ -21,631 +22,512 @@
 
   <a class="skip-link" href="#content">Skip to content</a>
 
-  <!-- Shared brand SVG defs: plotted-line divider, referenced via <use> below -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <g id="divider-point">
-        <line x1="30" y1="12" x2="210" y2="12" stroke="var(--lat-ink,#2E2925)" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
-        <circle cx="30" cy="12" r="3.4" fill="var(--lat-accent,#C96F4A)"/>
-        <circle cx="210" cy="12" r="3.4" fill="var(--lat-accent,#C96F4A)"/>
-      </g>
-    </defs>
-  </svg>
-
   <!-- ===== NAV ===== -->
-  <nav class="nav" id="nav">
-    <div class="nav__inner">
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
       <a href="#" class="nav__logo" aria-label="Latitude home">
-        <img src="assets/logo.png" alt="Latitude" height="36" />
+        <img src="assets/logo.png" alt="Latitude" width="150" height="45" />
       </a>
-      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
       </button>
-      <ul class="nav__links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="#week">How It Works</a></li>
-        <li><a href="#timings">Timings</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#booking">Book a Call</a></li>
-        <li><a href="#contact" class="nav__cta">Enquire Now</a></li>
-      </ul>
+      <nav class="nav__menu" id="navLinks" aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#week">How it works</a></li>
+          <li><a href="#timings">Timetable</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="#contact" class="nav__mail" aria-label="Send an enquiry">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></g></svg>
+          </a>
+          <a href="#booking" class="btn btn--accent btn--sm">Book a free call <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main id="content" tabindex="-1">
 
   <!-- ===== HERO ===== -->
   <section class="hero" id="hero">
-    <div class="hero__inner">
-      <div class="hero__text">
-        <p class="hero__eyebrow">Year 11 &amp; 12 Mathematics &middot; Sydney North-West</p>
-        <h1 class="hero__headline">
-          Small classes.<br />
-          <em>Real results.</em>
-        </h1>
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Rouse Hill &middot; Sydney&rsquo;s north-west</p>
+        <h1 class="hero__headline">Small-group Maths tutoring for Year&nbsp;11 and 12 students</h1>
         <p class="hero__sub">
-          Latitude runs intimate Maths groups of 2 to 4 students, close enough for every question to matter, structured enough to cover the whole course.
+          We teach every senior Maths course, from Standard to Extension 2. Students are grouped by year and course, and lessons follow the NSW syllabus.
         </p>
         <div class="hero__actions">
-          <a href="#contact" class="btn btn--accent">Enquire Now</a>
-          <a href="#timings" class="hero__link">View the timetable<span aria-hidden="true"> &rarr;</span></a>
+          <a href="#contact" class="btn btn--accent btn--lg">Make an enquiry</a>
+          <a href="#timings" class="btn btn--ghost btn--lg">See the timetable <span aria-hidden="true">&rarr;</span></a>
         </div>
-        <div class="hero__facts" aria-label="Key facts">
-          <span>2&ndash;4 per class</span>
-          <span>Weekly 2-hour lessons</span>
-          <span>Years 11 &amp; 12</span>
+        <div class="hero__modes">
+          <div class="mode">
+            <span class="mode__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></g></svg>
+            </span>
+            <span><strong>Main lesson</strong><br />Vinegar Hill Memorial Library</span>
+          </div>
+          <div class="mode">
+            <span class="mode__icon mode__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="11" rx="1.6"/><path d="M2 19h20"/></g></svg>
+            </span>
+            <span><strong>Homework help</strong><br />Online, every week</span>
+          </div>
         </div>
       </div>
-      <div class="hero__graphic" aria-hidden="true">
-        <!-- Latitude brand asset: coordinate plane with curve, tangent & plotted point -->
-        <svg class="hero__svg" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg" focusable="false">
-          <g fill="none" stroke="var(--lat-ink,#FBF6EE)" stroke-linecap="round" stroke-linejoin="round">
-            <g stroke-width="1" opacity="0.10">
-              <line x1="134.0" y1="40" x2="134.0" y2="300"/><line x1="190.0" y1="40" x2="190.0" y2="300"/><line x1="246.0" y1="40" x2="246.0" y2="300"/><line x1="302.0" y1="40" x2="302.0" y2="300"/><line x1="358.0" y1="40" x2="358.0" y2="300"/><line x1="414.0" y1="40" x2="414.0" y2="300"/>
-              <line x1="78" y1="248.0" x2="430.8" y2="248.0"/><line x1="78" y1="196.0" x2="430.8" y2="196.0"/><line x1="78" y1="144.0" x2="430.8" y2="144.0"/><line x1="78" y1="92.0" x2="430.8" y2="92.0"/><line x1="78" y1="40.0" x2="430.8" y2="40.0"/>
-            </g>
-            <g stroke-width="1.6" opacity="0.75">
-              <line x1="78" y1="40" x2="78" y2="312"/>
-              <line x1="66" y1="300" x2="442.0" y2="300"/>
-              <path d="M 74 48 L 78 40 L 82 48" opacity="0.9"/>
-              <path d="M 434.0 296 L 442.0 300 L 434.0 304"/>
-            </g>
-            <g stroke-width="1.4" opacity="0.55"><line x1="134.0" y1="300" x2="134.0" y2="294"/><line x1="190.0" y1="300" x2="190.0" y2="294"/><line x1="246.0" y1="300" x2="246.0" y2="294"/><line x1="302.0" y1="300" x2="302.0" y2="294"/><line x1="358.0" y1="300" x2="358.0" y2="294"/><line x1="414.0" y1="300" x2="414.0" y2="294"/><line x1="78" y1="248.0" x2="84" y2="248.0"/><line x1="78" y1="196.0" x2="84" y2="196.0"/><line x1="78" y1="144.0" x2="84" y2="144.0"/><line x1="78" y1="92.0" x2="84" y2="92.0"/><line x1="78" y1="40.0" x2="84" y2="40.0"/></g>
-            <path class="hero__curve hero__curve--alt" pathLength="1" d="M 111.6 277.1 L 116.1 276.1 L 120.6 275.1 L 125.0 274.1 L 129.5 273.1 L 134.0 272.0 L 138.5 270.8 L 143.0 269.6 L 147.4 268.4 L 151.9 267.2 L 156.4 265.9 L 160.9 264.5 L 165.4 263.1 L 169.8 261.7 L 174.3 260.2 L 178.8 258.7 L 183.3 257.1 L 187.8 255.5 L 192.2 253.8 L 196.7 252.0 L 201.2 250.2 L 205.7 248.3 L 210.2 246.4 L 214.6 244.3 L 219.1 242.3 L 223.6 240.1 L 228.1 237.9 L 232.6 235.6 L 237.0 233.2 L 241.5 230.7 L 246.0 228.2 L 250.5 225.6 L 255.0 222.9 L 259.4 220.0 L 263.9 217.1 L 268.4 214.1 L 272.9 211.0 L 277.4 207.8 L 281.8 204.5 L 286.3 201.0 L 290.8 197.5 L 295.3 193.8 L 299.8 190.0 L 304.2 186.0 L 308.7 182.0 L 313.2 177.7 L 317.7 173.4 L 322.2 168.9 L 326.6 164.2 L 331.1 159.4 L 335.6 154.4 L 340.1 149.3 L 344.6 144.0 L 349.0 138.4 L 353.5 132.7 L 358.0 126.9 L 362.5 120.8 L 367.0 114.5 L 371.4 107.9 L 375.9 101.2 L 380.4 94.2" stroke="var(--lat-accent-2,#54748E)" stroke-width="2" opacity="0.8"/>
-            <line class="hero__tangent" x1="275.2" y1="269.8" x2="407.2" y2="93.3" stroke="var(--lat-ink,#FBF6EE)" stroke-width="1.5" opacity="0.7" stroke-dasharray="1 7"/>
-            <path class="hero__curve hero__curve--main" pathLength="1" d="M 97.6 212.1 L 103.1 217.9 L 108.6 223.4 L 114.1 228.7 L 119.6 233.6 L 125.1 238.2 L 130.6 242.5 L 136.1 246.6 L 141.7 250.3 L 147.2 253.7 L 152.7 256.8 L 158.2 259.6 L 163.7 262.2 L 169.2 264.4 L 174.7 266.3 L 180.2 267.9 L 185.7 269.2 L 191.2 270.2 L 196.7 270.9 L 202.2 271.3 L 207.7 271.4 L 213.2 271.2 L 218.7 270.7 L 224.3 269.9 L 229.8 268.8 L 235.3 267.4 L 240.8 265.7 L 246.3 263.6 L 251.8 261.3 L 257.3 258.7 L 262.8 255.8 L 268.3 252.6 L 273.8 249.1 L 279.3 245.2 L 284.8 241.1 L 290.3 236.7 L 295.8 232.0 L 301.3 226.9 L 306.9 221.6 L 312.4 216.0 L 317.9 210.0 L 323.4 203.8 L 328.9 197.3 L 334.4 190.4 L 339.9 183.3 L 345.4 175.8 L 350.9 168.1 L 356.4 160.1 L 361.9 151.7 L 367.4 143.1 L 372.9 134.1 L 378.4 124.9 L 383.9 115.3 L 389.5 105.4 L 395.0 95.3 L 400.5 84.8 L 406.0 74.1 L 411.5 63.0 L 417.0 51.6 L 422.5 40.0 L 428.0 28.0" stroke="var(--lat-accent,#C96F4A)" stroke-width="2.6"/>
-          </g>
-          <circle class="hero__point" cx="341.2" cy="181.5" r="6.5" fill="none" stroke="var(--lat-ink,#FBF6EE)" stroke-width="1.4" opacity="0.5"/>
-          <circle class="hero__point" cx="341.2" cy="181.5" r="4" fill="var(--lat-accent,#C96F4A)"/>
-          <text x="344.0" y="63.4" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="17" fill="var(--lat-ink,#FBF6EE)" opacity="0.42">f(x)</text>
-          <text x="76" y="32.0" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="13" fill="var(--lat-ink,#FBF6EE)" opacity="0.32">y</text>
-          <text x="438.0" y="320" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="13" fill="var(--lat-ink,#FBF6EE)" opacity="0.32">x</text>
-        </svg>
+
+      <div class="hero__visual" aria-hidden="true">
+        <!-- decorative shapes -->
+        <svg class="deco deco--target" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--accent)" stroke-width="9"/><circle cx="40" cy="40" r="14" fill="none" stroke="var(--accent)" stroke-width="5"/><circle cx="40" cy="40" r="6" fill="var(--sun)"/></svg>
+        <svg class="deco deco--hex" viewBox="0 0 100 100"><polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="var(--blue-wash)" stroke="var(--blue)" stroke-width="2" opacity=".9"/></svg>
+        <svg class="deco deco--ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="76" fill="var(--blue-wash)"/><circle cx="80" cy="80" r="52" fill="none" stroke="var(--blue)" stroke-width="1.5" opacity=".35"/></svg>
+        <svg class="deco deco--chev" viewBox="0 0 40 160"><g fill="none" stroke="var(--line)" stroke-width="3"><path d="M4 8l16 12 16-12M4 24l16 12 16-12M4 40l16 12 16-12M4 56l16 12 16-12M4 72l16 12 16-12M4 88l16 12 16-12M4 104l16 12 16-12M4 120l16 12 16-12M4 136l16 12 16-12"/></g></svg>
+        <div class="deco deco--dots"></div>
+        <span class="deco deco--sun"></span>
+        <svg class="deco deco--curve" viewBox="0 0 220 120"><path d="M6 110 C 70 106, 120 80, 212 8" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/><circle cx="148" cy="62" r="5" fill="var(--accent)"/></svg>
+
+        <div class="hero__disc"></div>
+        <div class="hero__photo">
+          <img src="https://images.unsplash.com/photo-1758525861622-f4e7ac86a2d7?auto=format&amp;fit=crop&amp;crop=faces&amp;w=900&amp;h=900&amp;q=75" alt="" width="900" height="900" fetchpriority="high" />
+        </div>
+
+        <div class="stat stat--a"><span class="stat__num">2&ndash;4</span><span class="stat__label">Students per class</span></div>
+        <div class="stat stat--b"><span class="stat__num">2 hrs</span><span class="stat__label">Weekly lesson</span></div>
+        <div class="stat stat--c"><span class="stat__num">Weekly</span><span class="stat__label">Homework marked, feedback sent</span></div>
       </div>
     </div>
   </section>
 
   <!-- ===== ABOUT ===== -->
-  <section class="about" id="about">
-    <div class="about__inner">
-      <div class="about__body">
-        <span class="label">What We Do</span>
-        <h2 class="about__heading">The gap isn't about<br />who's smarter</h2>
-        <p>
-          Some schools around here get one Band 6 every few years. Other schools, not that far away, get over a hundred, every single year. That gap isn't about who's smarter. It's about resourcing, and it's the thing Latitude Tutoring is trying to do something about.
-        </p>
-        <p>
-          I'm also not going to pretend I can make maths fun, school already does enough of that damage with exams and stress. What I actually want is for a couple of years of maths to be manageable enough that a student keeps showing up and keeps improving, instead of coasting through and regretting it when the ATAR comes out.
-        </p>
-      </div>
-      <div class="about__aside">
-        <div class="about__stat-block">
-          <div class="about__stat">
-            <span class="about__stat-num">2&ndash;4</span>
-            <span class="about__stat-label">students per class</span>
-          </div>
-          <!-- brand divider: interval midpoint -->
-          <svg class="rule-svg" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-            <g stroke="var(--lat-ink,#2E2925)" stroke-width="1.4" stroke-linecap="round" opacity="0.85">
-              <line x1="52" y1="6" x2="52" y2="18"/>
-              <line x1="188" y1="6" x2="188" y2="18"/>
-              <line x1="52" y1="12" x2="112" y2="12" opacity="0.6"/>
-              <line x1="128" y1="12" x2="188" y2="12" opacity="0.6"/>
-            </g>
-            <circle cx="120" cy="12" r="3.4" fill="var(--lat-accent,#C96F4A)"/>
-          </svg>
-          <div class="about__detail">
-            <div class="about__detail-item">
-              <span class="about__dot" aria-hidden="true"></span>
-              Main lesson, weekly
-            </div>
-            <div class="about__detail-item">
-              <span class="about__dot" aria-hidden="true"></span>
-              Homework-help, weekly
-            </div>
-            <div class="about__detail-item">
-              <span class="about__dot" aria-hidden="true"></span>
-              NSW syllabus-aligned
-            </div>
-          </div>
+  <section class="section section--soft about" id="about">
+    <div class="container split">
+      <div class="collage reveal" aria-hidden="true">
+        <span class="collage__quarter"></span>
+        <div class="collage__main">
+          <img src="https://images.unsplash.com/photo-1758525860449-fa3602fceb31?auto=format&amp;fit=crop&amp;crop=faces&amp;w=800&amp;h=900&amp;q=75" alt="" width="800" height="900" loading="lazy" />
         </div>
+        <div class="collage__small">
+          <img src="https://images.unsplash.com/photo-1761546571631-a4d61b55cd2f?auto=format&amp;fit=crop&amp;w=500&amp;h=500&amp;q=70" alt="" width="500" height="500" loading="lazy" />
+        </div>
+        <span class="collage__sun"></span>
       </div>
-    </div>
-  </section>
-
-  <!-- ===== MISSION ===== -->
-  <section class="mission" id="mission">
-    <div class="mission__inner">
-      <span class="label label--accent">Our Story</span>
-      <blockquote class="mission__quote">
-        <!-- brand divider: brackets with point -->
-        <svg class="divider divider--brackets" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-          <g fill="none" stroke="var(--lat-ink,#2E2925)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-            <path d="M 74 5 L 68 5 L 68 19 L 74 19"/>
-            <path d="M 166 5 L 172 5 L 172 19 L 166 19"/>
-            <line x1="84" y1="12" x2="112" y2="12" opacity="0.6"/>
-            <line x1="128" y1="12" x2="156" y2="12" opacity="0.6"/>
-          </g>
-          <circle cx="120" cy="12" r="3.4" fill="var(--lat-accent,#C96F4A)"/>
-        </svg>
-        <p>"Your postcode<br />isn't your potential."</p>
-      </blockquote>
-      <div class="mission__body">
+      <div class="split__body reveal">
+        <span class="label">Why we started</span>
+        <h2 class="h2">A school&rsquo;s resources shouldn&rsquo;t decide how a student does in Maths</h2>
         <p>
-          I did Extension 2 through my own HSC, and I'm currently studying actuarial studies. Along the way I've come across how some of the stronger performing schools structure their HSC teaching, and a lot of what I do here is built around that.
+          Some schools in our area see a Band 6 in Maths once every few years. Others, not far away, have more than a hundred every year. The students aren&rsquo;t that different. The support they get is, and that&rsquo;s the gap Latitude was set up to help close.
         </p>
         <p>
-          I grew up in this area and I still live here. I'm not flying in from somewhere else to run a franchise, I'm teaching in the same library rooms these families already use, and I don't think where someone lives should decide how far they get in this subject.
+          We won&rsquo;t promise to make Maths fun. What we aim to do is keep the workload manageable, so students stay on top of the course through Year 11 and 12 rather than falling behind and trying to catch up before the HSC.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ===== COURSES WE TEACH ===== -->
-  <section class="courses" id="courses">
-    <div class="courses__inner">
-      <!-- brand divider: plotted line -->
-      <svg class="divider divider--point divider--left" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-        <use href="#divider-point"/>
-      </svg>
-      <span class="label">Courses We Teach</span>
-      <h2 class="courses__heading">Maths, and only maths</h2>
-      <p class="courses__intro">
-        Latitude doesn't do English, Science, or a bit of everything. It's a Maths-only tutoring centre, so every class is built around the NSW Mathematics syllabus and split by year and course level, meaning students are working alongside others doing the same course.
-      </p>
-      <div class="courses__grid">
-        <div class="courses__card">
-          <span class="courses__year">Year 11 &middot; Preliminary</span>
-          <ul class="courses__list">
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Standard</li>
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Advanced</li>
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Extension</li>
+  <!-- ===== STORY ===== -->
+  <section class="mission" id="story">
+    <div class="container mission__inner">
+      <div class="mission__quote reveal">
+        <span class="label label--light">Our story</span>
+        <blockquote>
+          <p>&ldquo;Your postcode isn&rsquo;t your potential.&rdquo;</p>
+        </blockquote>
+      </div>
+      <div class="mission__body reveal">
+        <p>
+          I took Extension 2 for my own HSC and I&rsquo;m now studying actuarial studies at university. Along the way I&rsquo;ve seen how some of the higher-performing schools organise their senior Maths teaching, and a lot of how Latitude runs is based on that.
+        </p>
+        <p>
+          This isn&rsquo;t a franchise. I grew up in the area, I still live here, and lessons are held in the local library that many of our families already use.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COURSES ===== -->
+  <section class="section courses" id="courses">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="label">Courses</span>
+        <h2 class="h2">We only teach Maths</h2>
+        <p>
+          Each class is made up of students in the same year doing the same course, so everyone is working through the same content at the same time.
+        </p>
+      </div>
+      <div class="courses__grid reveal">
+        <article class="course-card course-card--y11">
+          <div class="course-card__top">
+            <span class="course-card__year">Year 11</span>
+            <span class="course-card__stage">Preliminary</span>
+          </div>
+          <p class="course-card__note">Build a solid base in the Preliminary course before HSC assessments begin.</p>
+          <ul class="course-card__list">
+            <li>Mathematics Standard</li>
+            <li>Mathematics Advanced</li>
+            <li>Mathematics Extension</li>
           </ul>
-        </div>
-        <div class="courses__card courses__card--y12">
-          <span class="courses__year">Year 12 &middot; HSC</span>
-          <ul class="courses__list">
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Standard / Standard 2</li>
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Advanced</li>
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Extension 1</li>
-            <li><span class="about__dot" aria-hidden="true"></span>Mathematics Extension 2</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== WHAT WE OFFER ===== -->
-  <section class="offer" id="offer">
-    <div class="offer__inner">
-      <span class="label">What We Offer</span>
-      <h2 class="offer__heading">Two kinds of sessions,<br />one small group</h2>
-      <div class="offer__panels">
-        <article class="offer__panel offer__panel--primary">
-          <div class="offer__icon" aria-hidden="true">
-            <!-- brand icon: group classes -->
-            <svg viewBox="0 0 24 24" focusable="false">
-              <g fill="none" stroke="var(--lat-ink,#2E2925)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="6.5" cy="7.5" r="2"/>
-                <path d="M 3.3 13.5 a 3.2 3.2 0 0 1 6.4 0"/>
-                <circle cx="12" cy="6" r="2.1"/>
-                <path d="M 8.5 12.2 a 3.5 3.5 0 0 1 7 0"/>
-                <circle cx="17.5" cy="7.5" r="2"/>
-                <path d="M 14.3 13.5 a 3.2 3.2 0 0 1 6.4 0"/>
-                <line x1="4" y1="20" x2="19" y2="20" opacity="0.85"/>
-                <circle cx="19" cy="20" r="1.5" fill="var(--lat-accent,#C96F4A)" stroke="none"/>
-              </g>
-            </svg>
-          </div>
-          <p class="offer__panel-label">Group Theory Classes</p>
-          <h3 class="offer__panel-heading">Small groups<br />2 to 4 students, 2 hours</h3>
-          <p class="offer__panel-meta">Weekly &middot; In person &middot; Rouse Hill</p>
-          <p>I go through the actual lesson content properly, the way a teacher would, but without thirty other kids in the room I can actually slow down when something isn't landing.</p>
-          <p>If one student's stuck on a concept, odds are someone else in the group is too, so we deal with it there instead of moving on because the clock says so.</p>
         </article>
-        <article class="offer__panel offer__panel--secondary">
-          <div class="offer__icon" aria-hidden="true">
-            <!-- brand icon: homework help -->
-            <svg viewBox="0 0 24 24" focusable="false">
-              <g fill="none" stroke="var(--lat-ink,#2E2925)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M 7 3 h 7 l 3 3 v 15 a 0 0 0 0 1 0 0 H 7 a 0 0 0 0 1 0 0 Z"/>
-                <path d="M 14 3 v 3 h 3"/>
-                <line x1="9.5" y1="11" x2="15" y2="11" opacity="0.85"/>
-                <line x1="9.5" y1="14.2" x2="15" y2="14.2" opacity="0.85"/>
-                <line x1="9.5" y1="17.4" x2="13" y2="17.4" opacity="0.85"/>
-                <circle cx="9.5" cy="11" r="1.4" fill="var(--lat-accent,#C96F4A)" stroke="none"/>
-              </g>
-            </svg>
+        <article class="course-card course-card--y12">
+          <div class="course-card__top">
+            <span class="course-card__year">Year 12</span>
+            <span class="course-card__stage">HSC</span>
           </div>
-          <p class="offer__panel-label">Homework Help</p>
-          <h3 class="offer__panel-heading">Personalised<br />work sessions</h3>
-          <p class="offer__panel-meta">Weekly &middot; Online</p>
-          <p>Different day, same small group setup, but this one's open to anything as long as it's maths. School homework, an assessment, a topic that didn't click, doesn't have to be Latitude material at all.</p>
-          <p>It's basically a study session with someone in the room who can actually help. You get stuck, you flag it, we sort it out on the spot instead of you sitting there for twenty minutes going nowhere.</p>
+          <p class="course-card__note">Work through the HSC course with students sitting the same exam.</p>
+          <ul class="course-card__list">
+            <li>Mathematics Standard / Standard 2</li>
+            <li>Mathematics Advanced</li>
+            <li>Mathematics Extension 1</li>
+            <li>Mathematics Extension 2</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ===== HOW YOUR WEEK WORKS ===== -->
-  <section class="week" id="week">
-    <div class="week__inner">
-      <span class="label">How It Works</span>
-      <h2 class="week__heading">One lesson, one homework-help<br />session, every week</h2>
-      <p class="week__intro">
-        Every enrolled student gets two things each week: a main lesson and an online homework-help session. They don't have to fall on the same day, most families book them separately around school and everything else going on.
-      </p>
-      <div class="week__tracks">
-        <div class="week__track">
-          <span class="week__track-label">Main Lesson</span>
-          <p>This is where Latitude's planned syllabus content gets taught properly, in person, in a small group, working through the course in order.</p>
-        </div>
-        <div class="week__track week__track--alt">
-          <span class="week__track-label">Homework-Help Session</span>
-          <p>Online, and open to anything maths-related: school homework, an assessment question, a topic that didn't land in class, or Latitude's own homework.</p>
-        </div>
+  <!-- ===== TWO SESSIONS EACH WEEK ===== -->
+  <section class="section section--soft offer" id="week">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">How it works</span>
+        <h2 class="h2">Two sessions each week</h2>
+        <p>Every enrolled student has a main lesson and a homework-help session each week. They don&rsquo;t need to be on the same day.</p>
       </div>
-      <div class="week__flow">
-        <div class="week__flow-item">
-          <span class="step-num">1</span>
-          <p>Student attends the weekly lesson</p>
-        </div>
-        <div class="week__flow-item">
-          <span class="step-num">2</span>
-          <p>Homework goes out afterwards</p>
-        </div>
-        <div class="week__flow-item">
-          <span class="step-num">3</span>
-          <p>Homework is marked</p>
-        </div>
-        <div class="week__flow-item">
-          <span class="step-num">4</span>
-          <p>Feedback goes to the student and parent</p>
-        </div>
-      </div>
-      <p class="week__note">That last step is the one that matters most for parents, you're not left guessing how things are going, you get told.</p>
-    </div>
-  </section>
-
-  <!-- ===== LATITUDE OR PRIVATE ===== -->
-  <section class="vs" id="vs">
-    <div class="vs__inner">
-      <!-- brand divider: plotted line -->
-      <svg class="divider divider--point divider--left" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-        <use href="#divider-point"/>
-      </svg>
-      <span class="label">Private Tutoring vs Latitude Tutoring</span>
-      <h2 class="vs__heading">An honest comparison</h2>
-      <div class="vs__body">
-        <p>I'm not going to sit here and say private tutoring doesn't work, it does, and plenty of people do well with it. But it's got a few gaps that come up a lot.</p>
-        <p>One is that most private tutors are pretty nice, which sounds like a good thing but it means they're not always going to tell a student straight up that they're falling behind. In a small group you don't need anyone to say it. You just see a mate understanding something faster than you, and that's usually enough to make you actually try.</p>
-        <p>The other is scheduling. Tutors have their own exams and their own lives, and sessions move around because of that, which is fair enough but it's not great when you're trying to build momentum before a test. Latitude runs on set times each week, if you've booked in, that session's happening.</p>
-        <p>And private tutoring is one on one the whole way through, which sounds ideal but honestly it's a lot of hours for not much extra benefit once you're past the basics. The homework help sessions here give you that same one on one style support, work on whatever you actually need, but with the group still around you, so you get both.</p>
+      <div class="offer__grid">
+        <article class="panel reveal">
+          <div class="panel__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6.5" cy="7.5" r="2"/><path d="M 3.3 13.5 a 3.2 3.2 0 0 1 6.4 0"/>
+                <circle cx="12" cy="6" r="2.1"/><path d="M 8.5 12.2 a 3.5 3.5 0 0 1 7 0"/>
+                <circle cx="17.5" cy="7.5" r="2"/><path d="M 14.3 13.5 a 3.2 3.2 0 0 1 6.4 0"/>
+                <line x1="4" y1="19" x2="20" y2="19"/>
+              </g>
+            </svg>
+          </div>
+          <h3 class="panel__title">Main lesson</h3>
+          <p class="panel__meta"><span>Two hours</span><span>In person</span><span>Rouse Hill</span></p>
+          <p>We teach the course content in order, much as it would be taught at school, but to a small group rather than a class of thirty. That leaves time to stop and go over something again when it hasn&rsquo;t made sense.</p>
+          <p>If one student is stuck, others often are too, so we work through it together before moving on.</p>
+        </article>
+        <article class="panel panel--blue reveal">
+          <div class="panel__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 7 3 h 7 l 3 3 v 15 H 7 Z"/><path d="M 14 3 v 3 h 3"/>
+                <line x1="9.5" y1="11" x2="15" y2="11"/><line x1="9.5" y1="14.2" x2="15" y2="14.2"/><line x1="9.5" y1="17.4" x2="13" y2="17.4"/>
+              </g>
+            </svg>
+          </div>
+          <h3 class="panel__title">Homework-help session</h3>
+          <p class="panel__meta"><span>Online</span></p>
+          <p>Students can bring any Maths work they have: school homework, an assessment task, a topic from class they didn&rsquo;t follow, or the homework we&rsquo;ve set.</p>
+          <p>It runs like a supervised study session. When a student gets stuck, they ask, and we work through it with them on the spot.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ===== WHERE LESSONS RUN ===== -->
-  <section class="location" id="location">
-    <div class="location__inner">
-      <div class="location__body">
-        <span class="label">Location &amp; Online Support</span>
-        <h2 class="location__heading">Where lessons run</h2>
-        <p>Main lessons are in person at <strong>Vinegar Hill Memorial Library, Rouse Hill</strong>. That's the default for the weekly lesson, though online may be available depending on the class and the student's situation, worth asking when you enquire.</p>
-        <p>Homework-help sessions run online every week, so students can join from home without needing a second trip out.</p>
-        <p class="location__suburbs">Currently taking students from across Sydney's north-west, including Rouse Hill, The Ponds, Schofields, Tallawong, Riverstone, Kellyville, Castle Hill and surrounding suburbs.</p>
+  <!-- ===== AFTER EACH LESSON ===== -->
+  <section class="section week" id="after">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="label">Homework and feedback</span>
+        <h2 class="h2">After each lesson</h2>
       </div>
-      <div class="location__aside">
-        <div class="location__fact">
-          <span class="location__fact-label">Main lesson</span>
-          <span class="location__fact-value">In person &middot; Rouse Hill</span>
+      <ol class="flow reveal">
+        <li class="flow__item"><span class="flow__num">1</span><p>Homework is set, based on what was covered that week.</p></li>
+        <li class="flow__item"><span class="flow__num">2</span><p>Students hand it in and we mark it.</p></li>
+        <li class="flow__item"><span class="flow__num">3</span><p>We send feedback to the student and a parent, so you know how things are going without having to ask.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== GROUP VS PRIVATE ===== -->
+  <section class="section section--soft vs" id="vs">
+    <div class="container vs__grid">
+      <div class="vs__head reveal">
+        <span class="label">Group or private?</span>
+        <h2 class="h2">Why we teach in small groups</h2>
+        <p class="vs__intro">Private tutoring works well for plenty of students. These are the things we think a small group does better.</p>
+      </div>
+      <div class="vs__body reveal">
+        <div class="vs__item">
+          <h3>Students can see where they stand</h3>
+          <p>One-on-one tutors don&rsquo;t always tell a student plainly that they&rsquo;re falling behind. In a group, students can usually see it for themselves, and that&rsquo;s often what gets them to put in more effort.</p>
         </div>
-        <div class="location__fact">
-          <span class="location__fact-label">Homework-help</span>
-          <span class="location__fact-value">Online</span>
+        <div class="vs__item">
+          <h3>Classes run at set times</h3>
+          <p>Private sessions often get moved around the tutor&rsquo;s own exams and commitments. Our classes run at the same time each week, which makes it easier to keep a routine going before assessments.</p>
         </div>
-        <div class="location__fact">
-          <span class="location__fact-label">Online lessons</span>
-          <span class="location__fact-value">Available in some cases</span>
+        <div class="vs__item">
+          <h3>Individual help is still included</h3>
+          <p>Once a student has the basics, full one-on-one lessons are a lot of hours for limited extra benefit. The homework-help session gives them individual help with their own work, alongside the group lessons.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== WHO WE SERVE ===== -->
-  <section class="serve" id="serve">
-    <div class="serve__inner">
-      <div class="serve__icon" aria-hidden="true">
-        <!-- brand icon: student progress -->
-        <svg viewBox="0 0 24 24" focusable="false">
-          <g fill="none" stroke="var(--lat-ink,#FBF6EE)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="5" y1="4.5" x2="5" y2="19" opacity="0.9"/>
-            <line x1="5" y1="19" x2="20" y2="19" opacity="0.9"/>
-            <polyline points="7,16 11,12.5 15,10 18,6" stroke="var(--lat-accent,#C96F4A)" stroke-width="1.9"/>
-            <circle cx="7" cy="16" r="1.3" fill="var(--lat-ink,#FBF6EE)" stroke="none"/>
-            <circle cx="11" cy="12.5" r="1.3" fill="var(--lat-ink,#FBF6EE)" stroke="none"/>
-            <circle cx="15" cy="10" r="1.3" fill="var(--lat-ink,#FBF6EE)" stroke="none"/>
-            <circle cx="18" cy="6" r="2" fill="var(--lat-accent,#C96F4A)" stroke="none"/>
-          </g>
-        </svg>
+  <!-- ===== LOCATION ===== -->
+  <section class="section location" id="location">
+    <div class="container split split--reverse">
+      <div class="split__body reveal">
+        <span class="label">Location</span>
+        <h2 class="h2">Where lessons are held</h2>
+        <p>Main lessons are held in person at <strong>Vinegar Hill Memorial Library, Rouse Hill</strong>. Online lessons may be possible depending on the class and the student&rsquo;s circumstances, so please ask when you enquire.</p>
+        <p>Homework-help sessions are always online, so students don&rsquo;t need to make a second trip.</p>
+        <p class="location__suburbs">We take students from across the north-west, including Rouse Hill, The Ponds, Schofields, Tallawong, Riverstone, Kellyville and Castle Hill.</p>
       </div>
-      <span class="label label--white">Who We Help</span>
-      <h2 class="serve__heading">Currently welcoming<br />Year 11 &amp; Year 12 students</h2>
-      <p class="serve__sub">across Sydney's north-west</p>
-      <div class="serve__details">
-        <div class="serve__item">
-          <span class="serve__year">Year 11</span>
-          <span class="serve__note">Build your Maths foundations before the marks count</span>
+      <div class="location__visual reveal">
+        <div class="location__photo">
+          <img src="https://images.unsplash.com/photo-1629360057380-18b15b42e650?auto=format&amp;fit=crop&amp;crop=top&amp;w=900&amp;h=760&amp;q=75" alt="" width="900" height="760" loading="lazy" />
         </div>
-        <div class="serve__divider" aria-hidden="true"></div>
-        <div class="serve__item">
-          <span class="serve__year">Year 12</span>
-          <span class="serve__note">Focused HSC Maths preparation when it matters most</span>
-        </div>
+        <dl class="facts">
+          <div class="facts__row"><dt>Main lesson</dt><dd>In person &middot; Rouse Hill</dd></div>
+          <div class="facts__row"><dt>Homework help</dt><dd>Online</dd></div>
+          <div class="facts__row"><dt>Online lessons</dt><dd>Available in some cases</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
   <!-- ===== SAMPLE MATERIALS ===== -->
-  <section class="samples" id="samples">
-    <div class="samples__inner">
-      <span class="label">Sample Materials</span>
-      <h2 class="samples__heading">See the kind of work we use</h2>
-      <div class="samples__card">
-        <a class="samples__placeholder" id="samplePlaceholder" href="assets/latitude-sample-booklet.pdf" target="_blank" rel="noopener" download>
-          <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
-            <g fill="none" stroke="var(--lat-ink,#2E2925)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
-              <path d="M 7 3 h 7 l 3 3 v 15 a 0 0 0 0 1 0 0 H 7 a 0 0 0 0 1 0 0 Z"/>
-              <path d="M 14 3 v 3 h 3"/>
-              <line x1="9.5" y1="11" x2="15" y2="11"/>
-              <line x1="9.5" y1="14.2" x2="15" y2="14.2"/>
-              <line x1="9.5" y1="17.4" x2="13" y2="17.4"/>
+  <section class="section samples" id="samples">
+    <div class="container">
+      <div class="sample-card reveal">
+        <div class="sample-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 7 3 h 7 l 3 3 v 15 H 7 Z"/><path d="M 14 3 v 3 h 3"/>
+              <line x1="9.5" y1="11" x2="15" y2="11"/><line x1="9.5" y1="14.2" x2="15" y2="14.2"/><line x1="9.5" y1="17.4" x2="13" y2="17.4"/>
             </g>
           </svg>
-          <span>Download the sample booklet</span>
+        </div>
+        <div class="sample-card__text">
+          <span class="label">Sample material</span>
+          <h2 class="h3">See a sample of our lesson material</h2>
+          <p>An extract from one of our booklets, with syllabus-aligned examples, worked solutions and practice questions that set out each step of the method.</p>
+        </div>
+        <a class="btn btn--dark" href="assets/latitude-sample-booklet.pdf" target="_blank" rel="noopener" download>
+          Download sample (PDF)
         </a>
-        <p class="samples__caption">Latitude lessons use syllabus-aligned examples, worked solutions and practice questions designed to show not just the answer, but the method behind it.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== CLASS TIMINGS ===== -->
-  <section class="timings" id="timings">
-    <div class="timings__inner">
-      <div class="timings__head">
-        <div class="timings__head-icon" aria-hidden="true">
-          <!-- brand icon: class timetable -->
-          <svg viewBox="0 0 24 24" focusable="false">
-            <g fill="none" stroke="var(--lat-ink,#2E2925)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="4" y="5.5" width="16" height="14.5" rx="2"/>
-              <line x1="4" y1="10" x2="20" y2="10" opacity="0.85"/>
-              <line x1="8" y1="3.5" x2="8" y2="7"/>
-              <line x1="16" y1="3.5" x2="16" y2="7"/>
-              <rect x="6.6" y="12.2" width="3.4" height="2.6" rx="0.6" fill="var(--lat-accent,#C96F4A)" stroke="none"/>
-              <line x1="12" y1="13.5" x2="17.4" y2="13.5" opacity="0.55"/>
-              <line x1="7" y1="17.3" x2="17.4" y2="17.3" opacity="0.55"/>
-            </g>
-          </svg>
-        </div>
-        <div>
-          <p class="timings__eyebrow">Term 1, 2026</p>
-          <h2 class="timings__heading">Class Timetable</h2>
-        </div>
+  <!-- ===== TIMETABLE ===== -->
+  <section class="section section--soft timings" id="timings">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Term 1, 2026</span>
+        <h2 class="h2">Timetable</h2>
+        <p>Current class times. Each class runs for two hours.</p>
       </div>
-      <p class="timings__sub">Group classes follow the NSW Mathematics syllabus, alternating between the main lesson and personalised homework-help sessions across the week.</p>
-      <div class="timings__table-wrap">
-        <table class="timings__table">
-          <thead>
-            <tr>
-              <th class="timings__th timings__th--time">Time</th>
-              <th class="timings__th">Sunday</th>
-            </tr>
+      <div class="timetable reveal">
+        <div class="timetable__day">Sunday</div>
+        <table class="timetable__table">
+          <caption class="sr-only">Sunday class times</caption>
+          <thead class="sr-only">
+            <tr><th scope="col">Time</th><th scope="col">Class</th></tr>
           </thead>
           <tbody>
-            <tr class="timings__row">
-              <td class="timings__time">
-                <span class="timings__time-start">9:00am</span>
-                <span class="timings__time-end">11:00am</span>
-              </td>
-              <td class="timings__cell">
-                <div class="class-card class-card--y11">
-                  <span class="class-card__year">Year 11</span>
-                  <span class="class-card__name">Preliminary Mathematics</span>
-                  <span class="class-card__type">Theory &amp; Homework Help</span>
+            <tr>
+              <td class="slot__time"><span>9:00am</span><span>11:00am</span></td>
+              <td>
+                <div class="slot slot--y11">
+                  <span class="slot__year">Year 11</span>
+                  <span class="slot__name">Preliminary Mathematics</span>
+                  <span class="slot__type">Lesson and homework help</span>
                 </div>
               </td>
             </tr>
-            <tr class="timings__row">
-              <td class="timings__time">
-                <span class="timings__time-start">11:30am</span>
-                <span class="timings__time-end">1:30pm</span>
-              </td>
-              <td class="timings__cell">
-                <div class="class-card class-card--y12">
-                  <span class="class-card__year">Year 12</span>
-                  <span class="class-card__name">HSC Mathematics</span>
-                  <span class="class-card__type">Theory &amp; Homework Help</span>
+            <tr>
+              <td class="slot__time"><span>11:30am</span><span>1:30pm</span></td>
+              <td>
+                <div class="slot slot--y12">
+                  <span class="slot__year">Year 12</span>
+                  <span class="slot__name">HSC Mathematics</span>
+                  <span class="slot__type">Lesson and homework help</span>
                 </div>
               </td>
             </tr>
-            <tr class="timings__row">
-              <td class="timings__time">
-                <span class="timings__time-start">2:00pm</span>
-                <span class="timings__time-end">4:00pm</span>
-              </td>
-              <td class="timings__cell">
-                <div class="class-card class-card--y12">
-                  <span class="class-card__year">Year 12</span>
-                  <span class="class-card__name">HSC Mathematics</span>
-                  <span class="class-card__type">Homework Help</span>
+            <tr>
+              <td class="slot__time"><span>2:00pm</span><span>4:00pm</span></td>
+              <td>
+                <div class="slot slot--y12">
+                  <span class="slot__year">Year 12</span>
+                  <span class="slot__name">HSC Mathematics</span>
+                  <span class="slot__type">Homework help</span>
                 </div>
               </td>
             </tr>
           </tbody>
         </table>
-      </div>
-      <div class="timings__legend">
-        <span class="timings__legend-item timings__legend-item--y11">Year 11 &ndash; Preliminary</span>
-        <span class="timings__legend-item timings__legend-item--y12">Year 12 &ndash; HSC</span>
+        <div class="timetable__legend">
+          <span class="legend legend--y11">Year 11 Preliminary</span>
+          <span class="legend legend--y12">Year 12 HSC</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== PRICING ===== -->
-  <section class="pricing" id="pricing">
-    <div class="pricing__inner">
-      <span class="label">Pricing</span>
-      <h2 class="pricing__heading">Available on enquiry</h2>
-      <p>Pricing is available on enquiry so we can match the student to the right class, course level and support option. The weekly fee covers the main lesson, homework, marking and feedback, and the weekly online homework-help session.</p>
-    </div>
-  </section>
+  <!-- ===== FEES + ENROLMENT ===== -->
+  <section class="section enrol" id="enrol">
+    <div class="container">
+      <div class="pricing reveal" id="pricing">
+        <div>
+          <span class="label">Fees</span>
+          <h2 class="h3">Confirmed when you enquire</h2>
+        </div>
+        <p>We confirm fees once we know which class and course suit the student. The weekly fee covers the main lesson, homework marking and feedback, and the online homework-help session.</p>
+      </div>
 
-  <!-- ===== HOW ENROLMENT WORKS ===== -->
-  <section class="enrol" id="enrol">
-    <div class="enrol__inner">
-      <span class="label">How Enrolment Works</span>
-      <h2 class="enrol__heading">Getting started</h2>
-      <div class="enrol__steps">
-        <div class="enrol__step">
-          <span class="step-num">1</span>
+      <div class="section-head section-head--center reveal">
+        <span class="label">Enrolment</span>
+        <h2 class="h2">How to enrol</h2>
+      </div>
+      <ol class="steps reveal">
+        <li class="step">
+          <span class="step__num">1</span>
           <h3>Send an enquiry</h3>
-          <p>Fill in the form below with your child's year and course.</p>
-        </div>
-        <div class="enrol__step">
-          <span class="step-num">2</span>
-          <h3>We check the details</h3>
-          <p>Year level, course, and where the student's currently at.</p>
-        </div>
-        <div class="enrol__step">
-          <span class="step-num">3</span>
-          <h3>We recommend a class</h3>
-          <p>A suitable group and support option, based on what's actually needed.</p>
-        </div>
-        <div class="enrol__step">
-          <span class="step-num">4</span>
-          <h3>Start the routine</h3>
-          <p>Join a small group and begin the weekly lesson and homework-help routine.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+          <p>Use the form below, or book a call if you&rsquo;d rather talk first.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">2</span>
+          <h3>We talk it through</h3>
+          <p>We&rsquo;ll ask about year level, course, and how the student is going at school.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">3</span>
+          <h3>We suggest a class</h3>
+          <p>Based on that, we&rsquo;ll recommend a group and let you know the fee.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">4</span>
+          <h3>Lessons start</h3>
+          <p>The student joins their group and starts the weekly lesson and homework-help routine.</p>
+        </li>
+      </ol>
 
-  <!-- ===== STUDENT & PARENT FEEDBACK ===== -->
-  <section class="feedback" id="feedback">
-    <div class="feedback__inner">
-      <span class="label">Student &amp; Parent Feedback</span>
-      <h2 class="feedback__heading">Feedback coming soon</h2>
-      <p>Latitude is a new tutoring centre, and I'd rather wait and show you real feedback from real families than put something made up here in the meantime. Once classes are underway, this space will carry genuine feedback from the parents and students actually attending.</p>
+      <div class="feedback reveal" id="feedback">
+        <span class="label">Reviews</span>
+        <h3 class="h3">No reviews yet</h3>
+        <p>We&rsquo;re a new business, so we don&rsquo;t have reviews to show yet. We&rsquo;ll add feedback from families once our first classes have been running for a while.</p>
+      </div>
     </div>
   </section>
 
   <!-- ===== FAQ ===== -->
-  <section class="faq" id="faq">
-    <div class="faq__inner">
-      <!-- brand divider: plotted line -->
-      <svg class="divider divider--point divider--left" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-        <use href="#divider-point"/>
-      </svg>
-      <span class="label">FAQ</span>
-      <h2 class="faq__heading">Common questions</h2>
-      <div class="faq__list">
+  <section class="section section--soft faq" id="faq">
+    <div class="container faq__grid">
+      <div class="faq__head reveal">
+        <span class="label">FAQ</span>
+        <h2 class="h2">Questions from parents</h2>
+        <div class="faq__cta">
+          <p><strong>Can&rsquo;t see your question?</strong> Book a free call, or send us an enquiry using the form below.</p>
+          <a href="#booking" class="btn btn--accent">Book a free call</a>
+        </div>
+      </div>
+      <div class="faq__list reveal">
         <details class="faq__item">
-          <summary>What maths courses do you teach?</summary>
-          <p>Latitude is Maths-only: Year 11 Preliminary (Standard, Advanced, Extension) and Year 12 HSC (Standard/Standard 2, Advanced, Extension 1, Extension 2). See <a href="#courses">Courses We Teach</a> above for the full list.</p>
+          <summary>Which Maths courses do you teach?</summary>
+          <p>Year 11 Mathematics Standard, Advanced and Extension, and Year 12 Mathematics Standard/Standard 2, Advanced, Extension 1 and Extension 2. We don&rsquo;t teach other subjects.</p>
         </details>
         <details class="faq__item">
           <summary>How many students are in each class?</summary>
-          <p>Classes run small, 2 to 4 students, so there's room for actual questions instead of just watching a whiteboard.</p>
+          <p>Between two and four.</p>
         </details>
         <details class="faq__item">
           <summary>Where are lessons held?</summary>
-          <p>Main lessons are in person at Vinegar Hill Memorial Library, Rouse Hill.</p>
+          <p>At Vinegar Hill Memorial Library, Rouse Hill.</p>
         </details>
         <details class="faq__item">
           <summary>Are online lessons available?</summary>
-          <p>In some cases, yes, it depends on the class and the student's situation. Homework-help sessions run online every week regardless.</p>
+          <p>Sometimes, depending on the class and the student&rsquo;s circumstances. Homework-help sessions are always online.</p>
         </details>
         <details class="faq__item">
-          <summary>What is the homework-help session?</summary>
-          <p>A weekly online session where students can bring school homework, an assessment question, a topic that didn't click, or Latitude's own homework.</p>
+          <summary>What happens in a homework-help session?</summary>
+          <p>Students work on their own Maths, whether that&rsquo;s school homework, an assessment task, something from class they didn&rsquo;t follow, or our homework, and ask for help when they get stuck. It doesn&rsquo;t have to be Latitude material.</p>
         </details>
         <details class="faq__item">
-          <summary>Can students bring school homework or assessment questions?</summary>
-          <p>Yes, that's exactly what the homework-help session is for. It doesn't have to be Latitude material.</p>
+          <summary>Do you set and mark homework?</summary>
+          <p>Yes. Homework is set after each main lesson and we mark it.</p>
         </details>
         <details class="faq__item">
-          <summary>Do you give and mark homework?</summary>
-          <p>Yes. Homework goes out after the main lesson and is marked.</p>
+          <summary>Will I hear how my child is going?</summary>
+          <p>Yes. Feedback on marked homework goes to both the student and a parent.</p>
         </details>
         <details class="faq__item">
-          <summary>Do parents receive feedback?</summary>
-          <p>Yes. Feedback on marked homework goes to both the student and the parent, so you're not left guessing how things are going.</p>
+          <summary>What if a student misses a class?</summary>
+          <p>We can&rsquo;t guarantee a replacement lesson. If the same lesson is running on another day and there&rsquo;s room, the student may be able to attend that one. Otherwise, they can use the homework-help session to catch up on what they missed.</p>
         </details>
         <details class="faq__item">
-          <summary>What happens if a student misses a class?</summary>
-          <p>A replacement isn't guaranteed, but if the same lesson is running again on another day and there's space, the student may be able to attend that one instead. Otherwise, the online homework-help session is there to catch up on whatever was missed.</p>
+          <summary>How much does it cost?</summary>
+          <p>We confirm fees once we know which class and course suit the student. Send an enquiry and we&rsquo;ll let you know.</p>
         </details>
         <details class="faq__item">
-          <summary>How much does tutoring cost?</summary>
-          <p>Pricing is available on enquiry, so we can match the student to the right class, course and support option before quoting a fee.</p>
-        </details>
-        <details class="faq__item">
-          <summary>Can students join mid-term?</summary>
-          <p>Often, yes, it depends on space in the right group. Enquire and we'll let you know what's currently available.</p>
+          <summary>Can students start partway through a term?</summary>
+          <p>Usually, if there&rsquo;s room in the right group. Send an enquiry and we&rsquo;ll tell you what&rsquo;s available.</p>
         </details>
       </div>
     </div>
   </section>
 
   <!-- ===== BOOK A CALL ===== -->
-  <section class="booking" id="booking">
-    <div class="booking__inner">
-      <div class="booking__header">
-        <span class="label">Free Consultation</span>
-        <h2 class="booking__heading">Book a free 30-minute call</h2>
-        <p class="booking__sub">Not sure if Latitude is the right fit? Book a free call and we'll walk you through how it works, answer any questions, and help you figure out the best option for your student.</p>
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="label">Free call</span>
+        <h2 class="h2">Book a free 30-minute call</h2>
+        <p>If you&rsquo;re not sure whether Latitude is the right fit, pick a time to talk. We&rsquo;ll explain how classes work, answer your questions and suggest the best option for the student.</p>
       </div>
-      <div class="calendly-inline-widget" data-url="https://calendly.com/tutoringlatitude/30min" style="min-width:320px;height:700px;"></div>
+      <div class="booking__frame">
+        <div class="calendly-inline-widget" data-url="https://calendly.com/tutoringlatitude/30min" style="min-width:320px;height:700px;"></div>
+      </div>
     </div>
   </section>
   <!-- Calendly's widget.js is lazy-loaded by js/main.js when this section nears the viewport -->
 
   <!-- ===== CONTACT ===== -->
-  <section class="contact" id="contact">
-    <div class="contact__inner">
-      <div class="contact__header">
-        <!-- brand divider: plotted line -->
-        <svg class="divider divider--point divider--left" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-          <use href="#divider-point"/>
-        </svg>
-        <span class="label">Get in Touch</span>
-        <h2 class="contact__heading">Enquire about a place</h2>
-        <p class="contact__sub">Fill in your details and we'll get back to you within one business day.</p>
+  <section class="section section--soft contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__head reveal">
+        <span class="label">Enquiries</span>
+        <h2 class="h2">Send an enquiry</h2>
+        <p>Tell us a little about the student and we&rsquo;ll reply within one business day.</p>
+        <ul class="contact__points">
+          <li>
+            <span class="mode__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></g></svg></span>
+            <span>Vinegar Hill Memorial Library, Rouse Hill</span>
+          </li>
+        </ul>
       </div>
-      <form class="contact__form" id="enquiryForm" novalidate>
+      <form class="form reveal" id="enquiryForm" novalidate>
         <div data-fs-error class="form__fs-error" role="alert" aria-live="polite"></div>
         <div class="form__row form__row--two">
           <div class="form__field">
-            <label for="fname">Parent / student name</label>
-            <input type="text" id="fname" name="name" placeholder="Alex Smith" autocomplete="name" required data-fs-field />
+            <label for="fname">Parent or student name</label>
+            <input type="text" id="fname" name="name" autocomplete="name" required data-fs-field />
             <span data-fs-error="name" class="form__field-error"></span>
           </div>
           <div class="form__field">
-            <label for="femail">Email address</label>
-            <input type="email" id="femail" name="email" placeholder="alex@example.com" autocomplete="email" required data-fs-field />
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" autocomplete="email" required data-fs-field />
             <span data-fs-error="email" class="form__field-error"></span>
           </div>
         </div>
         <div class="form__row form__row--two">
           <div class="form__field">
-            <label for="fphone">Phone number</label>
+            <label for="fphone">Phone <span class="form__optional">(optional)</span></label>
             <input type="tel" id="fphone" name="phone" placeholder="04xx xxx xxx" autocomplete="tel" data-fs-field />
           </div>
           <div class="form__field">
-            <label for="fyear">Student year group</label>
+            <label for="fyear">Year group</label>
             <select id="fyear" name="year" data-fs-field>
-              <option value="">Select year&hellip;</option>
+              <option value="">Select</option>
               <option value="11">Year 11</option>
               <option value="12">Year 12</option>
             </select>
@@ -653,9 +535,9 @@
         </div>
         <div class="form__row form__row--two">
           <div class="form__field">
-            <label for="fcourse">Maths course level</label>
+            <label for="fcourse">Maths course</label>
             <select id="fcourse" name="course" data-fs-field>
-              <option value="">Select course&hellip;</option>
+              <option value="">Select</option>
               <option value="standard">Mathematics Standard</option>
               <option value="standard-2">Mathematics Standard 2 (Year 12 only)</option>
               <option value="advanced">Mathematics Advanced</option>
@@ -666,30 +548,30 @@
             </select>
           </div>
           <div class="form__field">
-            <label for="fsupport">Preferred support</label>
+            <label for="fsupport">Interested in</label>
             <select id="fsupport" name="support" data-fs-field>
-              <option value="">Select preferred support&hellip;</option>
-              <option value="in-person">In-person lesson</option>
-              <option value="online">Online support</option>
-              <option value="homework-help">Homework help</option>
-              <option value="unsure">Unsure</option>
+              <option value="">Select</option>
+              <option value="in-person">In-person lessons</option>
+              <option value="online">Online lessons</option>
+              <option value="homework-help">Homework help only</option>
+              <option value="unsure">Not sure yet</option>
             </select>
           </div>
         </div>
         <div class="form__row">
           <div class="form__field">
-            <label for="fmessage">Message <span class="form__optional">(optional)</span></label>
-            <textarea id="fmessage" name="message" rows="4" placeholder="Tell us a bit about your Maths course and what you're working on…" data-fs-field></textarea>
+            <label for="fmessage">Anything else we should know? <span class="form__optional">(optional)</span></label>
+            <textarea id="fmessage" name="message" rows="4" placeholder="For example, topics the student is finding difficult or upcoming assessments" data-fs-field></textarea>
           </div>
         </div>
         <div class="form__row form__row--action">
-          <button type="submit" class="btn btn--accent" data-fs-submit-btn>Send Enquiry</button>
-        </div>
-        <div class="form__success" id="formSuccess" role="alert" aria-live="polite" style="display:none">
-          <span class="form__success-dot" aria-hidden="true"></span>
-          Thanks, we'll be in touch shortly.
+          <button type="submit" class="btn btn--accent btn--lg" data-fs-submit-btn>Send enquiry</button>
         </div>
       </form>
+      <div class="form__success" id="formSuccess" role="alert" aria-live="polite" style="display:none">
+        <span class="form__success-dot" aria-hidden="true"></span>
+        Thanks, we&rsquo;ve received your enquiry. We&rsquo;ll reply within one business day.
+      </div>
     </div>
   </section>
 
@@ -697,19 +579,24 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <div class="footer__inner">
-      <!-- brand divider: plotted line (cream line via --lat-ink override in CSS) -->
-      <svg class="divider divider--point footer__divider" viewBox="0 0 240 24" aria-hidden="true" focusable="false">
-        <use href="#divider-point"/>
-      </svg>
+    <div class="container">
       <div class="footer__row">
         <div class="footer__brand">
-          <img src="assets/logo.png" alt="Latitude" class="footer__logo" height="28" />
-          <p class="footer__tagline">Your postcode isn't your potential.</p>
+          <span class="footer__wordmark">Latitude</span>
+          <svg class="footer__rule" viewBox="0 0 140 10" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="135" y2="5" stroke="var(--accent)" stroke-width="1.6"/><circle cx="5" cy="5" r="3.2" fill="var(--accent)"/><circle cx="135" cy="5" r="3.2" fill="var(--accent)"/></svg>
+          <p class="footer__tagline">Year 11 and 12 Maths tutoring in Rouse Hill.</p>
         </div>
-        <div class="footer__meta">
-          <p>&copy; <span id="footerYear"></span> Latitude Tutoring. Sydney, NSW.</p>
-        </div>
+        <ul class="footer__links">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#timings">Timetable</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#booking">Book a call</a></li>
+          <li><a href="#contact">Enquire</a></li>
+        </ul>
+      </div>
+      <div class="footer__meta">
+        <p>&copy; <span id="footerYear"></span> Latitude Tutoring, Rouse Hill NSW</p>
+        <p>Photos by Vitaly Gariev, Minh &#272;&#7913;c and sofatutor on Unsplash</p>
       </div>
     </div>
   </footer>
